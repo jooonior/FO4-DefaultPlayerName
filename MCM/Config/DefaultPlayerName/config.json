@@ -1,0 +1,24 @@
+{
+	"modName": "DefaultPlayerName",
+	"displayName": "Default Player Name",
+	"minMcmVersion": 2,
+	"pluginRequirements": ["DefaultPlayerName.esp"],
+	"content": [
+		{
+			"id": "sDefaultMaleName:DefaultPlayerName",
+			"text": "Default Male Name",
+			"type": "textinput",
+			"valueOptions": {
+				"sourceType": "ModSettingString"
+			}
+		},
+		{
+			"id": "sDefaultFemaleName:DefaultPlayerName",
+			"text": "Default Female Name",
+			"type": "textinput",
+			"valueOptions": {
+				"sourceType": "ModSettingString"
+			}
+		}
+	]
+}

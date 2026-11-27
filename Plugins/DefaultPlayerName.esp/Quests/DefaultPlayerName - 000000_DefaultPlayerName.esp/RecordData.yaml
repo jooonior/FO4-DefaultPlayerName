@@ -1,0 +1,20 @@
+FormKey: 000000:DefaultPlayerName.esp
+EditorID: DefaultPlayerName
+VirtualMachineAdapter:
+  Scripts:
+  - Name: DefaultPlayerName
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Player
+      Object: 000007:Fallout4.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: PlayerRef
+      Object: 000014:Fallout4.esm
+  Script:
+    Name: ''
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  - RunOnce
+UnusedConditions: []
