@@ -1,0 +1,44 @@
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Default Player Name</moduleName>
+	<installSteps order="Explicit">
+		<installStep name="Choose Option">
+			<optionalFileGroups order="Explicit">
+				<group name="Select an option:" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Mod">
+							<description></description>
+							<files>
+								<file source="DefaultPlayerName.esp" priority="0"/>
+								<folder source="Scripts" priority="0"/>
+								<folder source="MCM\Config" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Required"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Default Config">
+							<description></description>
+							<files>
+								<folder source="MCM\Settings" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<!-- MO2 by default always reports non-plugin files as missing. -->
+												<fileDependency file="MCM/Settings/DefaultPlayerName.ini" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>
