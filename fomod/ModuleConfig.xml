@@ -1,12 +1,20 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
 	<moduleName>Default Player Name</moduleName>
+	<moduleDependencies operator="And">
+		<!-- https://falloutck.uesp.net/wiki/SetName_-_Form -->
+		<f4seDependency version="0.3.1"/>
+	</moduleDependencies>
 	<installSteps order="Explicit">
-		<installStep name="Choose Option">
+		<installStep name="Default Player Name">
 			<optionalFileGroups order="Explicit">
-				<group name="Select an option:" type="SelectAny">
+				<group name="Select files to install" type="SelectAny">
 					<plugins order="Explicit">
 						<plugin name="Mod">
-							<description></description>
+							<description>
+Gives new characters a pre-configured default name (Nate/Nora). Requires F4SE/F4SEVR.
+
+If you have MCM, you can change the default names in-game or by editing "MCM/Settings/DefaultPlayerName.ini".
+							</description>
 							<files>
 								<file source="DefaultPlayerName.esp" priority="0"/>
 								<folder source="Scripts" priority="0"/>
@@ -17,7 +25,9 @@
 							</typeDescriptor>
 						</plugin>
 						<plugin name="Default Config">
-							<description></description>
+							<description>
+Install (or replace existing) mod configuration in "MCM/Settings/DefaultPlayerName.ini" so that you can edit it right away. Otherwise, MCM will create this file once you change mod settings in-game.
+							</description>
 							<files>
 								<folder source="MCM\Settings" priority="0"/>
 							</files>
