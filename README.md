@@ -3,7 +3,7 @@
 Fallout 4 mod that gives new characters a pre-configured default name,
 which gets you through the SPECIAL menu without a working keyboard (VR bug).
 
-Requires [F4SE]/[F4SEVR].
+Requires [F4SE]/[F4SEVR] and [Daytripper 4] (only in VR).
 
 ![thumbnail](docs/thumb.png)
 
@@ -22,4 +22,5 @@ sDefaultFemaleName=Nora
 
 [F4SE]: https://www.nexusmods.com/fallout4/mods/42147
 [F4SEVR]: https://www.nexusmods.com/fallout4/mods/42159
+[Daytripper 4]: https://www.nexusmods.com/fallout4/mods/91141
 [MCM]: https://www.nexusmods.com/fallout4/mods/21497
