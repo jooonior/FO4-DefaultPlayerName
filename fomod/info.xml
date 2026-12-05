@@ -1,5 +1,6 @@
 <fomod>
 	<Name>Default Player Name</Name>
 	<Author>junior</Author>
+	<Version>$Format:%(describe:tags)$</Version>
 	<Website>https://github.com/jooonior/FO4-DefaultPlayerName</Website>
 </fomod>
